@@ -1,0 +1,2 @@
+Resource_ID,Resource_Name,Category,Description,URL,Resource_Owner,Access_Requirements,Status,Last_Verified,Maintenance_Contact,Quick_Access,Notes
+R001,Timekeeping App,Timekeeping,Clock in and out and submit weekly timesheets.,,Operations,"All staff, individual login",Placeholder,,,Yes,Confirm tool name and sign-in URL

@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+.vscode/
+node_modules/
+*.log
+# Never commit real credentials or private exports
+.env
+*.secret
+private/
+.DS_Store
+.vscode/
+.env
+.env.*
+node_modules/
+__pycache__/
